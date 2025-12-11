@@ -1,0 +1,15 @@
+@font-face {
+    font-family: 'DIN';
+    src: url('fonts/DIN.ttf');
+}
+
+body {
+
+}
+.number {
+    font-family: 'DIN';
+    font-size: 200px;
+}
+.number2 {
+    font-size: 200px;
+}
